@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jet WordRush – Rdanhel Dev</title>
+  <meta name="description" content="Jet WordRush: slovní závod pro dva telefony. Společná banka 15 písmen, kdo dřív klepne, ten písmeno má. Skládej česká slova, delší slovo = víc bodů. Trénink proti počítači. Android, zdarma, bez reklam, open source (GPL).">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<!--NAV-->
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Menu">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/favicon.svg" alt="">Rdanhel Dev</a>
+    <label for="nav-toggle" class="burger" aria-hidden="true"><span></span></label>
+  </div>
+</header>
+<nav class="sidebar" aria-label="Hlavní menu">
+  <a class="brand" href="../"><img src="../assets/img/favicon.svg" alt="">Rdanhel Dev</a>
+  <a href="../">Domů</a>
+  <a href="../testovani/">Hledáme testery</a>
+  <span class="group">Projekty</span>
+  <a class="sub" href="../jetretrograndprix/">Jet Retro Grand Prix</a>
+  <a class="sub" href="../jetgolfcompanion/">Jet Golf Companion</a>
+  <a class="sub" href="../jetpencilprix/">Jet Pencil Prix</a>
+  <a class="sub" href="../jetseabattle/">Jet Sea Battle</a>
+  <a class="sub" href="../jettaktik/">Jet Taktik</a>
+  <a class="sub" href="../jetbrix/">Jet Brix</a>
+  <a class="sub" href="../jetstrata/">Jet Strata</a>
+  <a class="sub" href="../jetdesitka/">Jet Desítka</a>
+  <a class="sub" href="../jetwordrush/" aria-current="page">Jet WordRush</a>
+  <span class="group">Soukromí</span>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/">Přehled zásad</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-retro-grand-prix/">Jet Retro Grand Prix</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-golf-companion/">Jet Golf Companion</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-pencil-prix/">Jet Pencil Prix</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-sea-battle/">Jet Sea Battle</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-taktik/">Jet Taktik</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-brix/">Jet Brix</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-strata/">Jet Strata</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-desitka/">Jet Desítka</a>
+  <a class="sub" href="../zasady-ochrany-osobnich-udaju/jet-wordrush/">Jet WordRush</a>
+  <span class="group">Odkazy</span>
+  <a class="sub" href="https://github.com/RdanhelDev">GitHub</a>
+</nav>
+<label for="nav-toggle" class="scrim"></label>
+<div class="checker" aria-hidden="true"></div>
+<!--/NAV-->
+
+<main>
+  <div class="wrap">
+
+    <div class="hero">
+      <img src="../assets/img/jetwordrush/ikona.png" width="112" height="112" alt="Ikona Jet WordRush" style="border-radius:24px;margin-bottom:18px">
+      <span class="eyebrow">Projekt</span>
+      <h1>Jet WordRush</h1>
+      <p class="lead">Rychlý slovní souboj pro dva hráče, každý na svém telefonu. Uprostřed je společná banka 15 písmen a kdo na písmeno klepne dřív, ten ho má. Na uvolněné místo za sekundu přiletí nové. Skládáš česká slova, čím delší, tím víc bodů – ale nesmysl body sebere. Vyhrává ten, kdo má víc bodů, až někdo složí deset slov.</p>
+      <div class="badges">
+        <span class="badge">Android</span>
+        <span class="badge">Čeština</span>
+        <span class="badge">Bez reklam</span>
+        <span class="badge">2 hráči · Wi-Fi</span>
+        <span class="badge">Trénink proti počítači</span>
+        <span class="badge">Open source (GPL)</span>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#hra">Jak se hraje</a>
+        <a class="btn ghost" href="#screenshoty">Screenshoty</a>
+      </div>
+    </div>
+
+    <section id="hra">
+      <h2>Hra v kostce</h2>
+      <p class="section-lead">Pravidla vysvětlíš za minutu, ale u hry se zapotíš. Soupeř ti může písmeno vyfouknout přímo před nosem.</p>
+
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Společná banka</h3>
+          <p>Oba hráči vidí stejných 15 písmen. Klepnutím si písmeno vezmeš do svého slova a soupeři zmizí. Na jeho místo za sekundu přiletí nové. Aspoň třetina banky jsou samohlásky, takže se slovo dá složit vždycky.</p>
+        </div>
+        <div class="card">
+          <h3>Body za délku</h3>
+          <p>Slovo musí mít aspoň 3 písmena. 3 písmena = 3 body, 4 = 8, 5 = 16 a každé další písmeno body zdvojnásobí: šest písmen 32, sedm 64. Dlouhé slovo se vyplatí, jen ho musíš stihnout poskládat.</p>
+        </div>
+        <div class="card">
+          <h3>Nesmysl se trestá</h3>
+          <p>Když odešleš slovo, které neexistuje, stejný počet bodů se ti odečte. Slovo, které už ve hře padlo, se nepočítá, ale písmena ti zůstanou na další pokus.</p>
+        </div>
+        <div class="card">
+          <h3>Základní tvar</h3>
+          <p>Platí jen slova v základním tvaru, jak je najdeš ve slovníku: pes, kočka, běžet, dobrý. Ne psa, kočkou, běžel ani lepší. Vlastní jména neplatí.</p>
+        </div>
+        <div class="card">
+          <h3>Výměna písmene</h3>
+          <p>Po každém odeslaném slově si můžeš jedno písmeno v bance vyměnit za jiné. Zbavíš se nepoužitelného písmene, nebo soupeři vezmeš to, na které zrovna čeká. Volbu můžeš i přeskočit.</p>
+        </div>
+        <div class="card">
+          <h3>Deset slov a konec</h3>
+          <p>Hra končí, jakmile někdo složí deset platných slov. Vyhrává víc bodů, takže i pomalejší hráč s dlouhými slovy může vyhrát. Odveta je na jedno klepnutí.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="rezimy">
+      <h2>Dva telefony a trénink</h2>
+      <p class="section-lead">Hraje se přes domácí Wi-Fi, bez internetu, účtů a registrace.</p>
+      <div class="split">
+        <div>
+          <ul class="check">
+            <li><b>Hra dvou telefonů</b> – jeden hru založí, druhý ji v téže Wi-Fi síti najde a připojí se. Telefony si posílají jen průběh partie, žádný server ani internet nepotřebují.</li>
+            <li><b>Férové klepání</b> – hra měří zpoždění sítě a bere ho v úvahu, takže zakládající telefon nemá výhodu. Kdo klepne dřív, ten písmeno má.</li>
+            <li><b>Trénink proti počítači</b> – když nemáš soupeře, hraj proti počítači ve třech rychlostech: pomalý, střední a rychlý.</li>
+            <li><b>Rozporovaná slova</b> – když hra slovo posoudí špatně, po hře ho označíš. Seznam pak můžeš poslat a podle něj se slovník v další verzi opraví.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Hra v číslech</h3>
+          <ul>
+            <li>Banka <b>15 písmen</b>, aspoň 5 samohlásek</li>
+            <li>Nové písmeno <b>za 1 sekundu</b></li>
+            <li>Slovo <b>3–12 písmen</b></li>
+            <li>Slovník <b>64 510 českých slov</b></li>
+            <li>Konec hry <b>10 platných slov</b></li>
+            <li>Reklamy a nákupy <b>žádné</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="slovnik">
+      <h2>Slovník</h2>
+      <p class="section-lead">Slovník je v telefonu, hra ho nestahuje z internetu. Vznikl ze dvou volně dostupných zdrojů.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Český národní korpus</h3>
+          <p>Srovnávací frekvenční seznamy korpusů SYN2000, SYN2005, SYN2010 a SYN2015 (Ústav Českého národního korpusu FF UK, licence CC BY 4.0). Z nich jsou základní tvary slov a jejich četnost, takže ve hře nejsou jen vzácné a zastaralé výrazy.</p>
+        </div>
+        <div class="card">
+          <h3>Kontrola pravopisu hunspell</h3>
+          <p>Český slovník cs_CZ z LibreOffice (© Pavel Janík, licence GNU GPL 2). Slovo z korpusu se do hry dostane, jen když ho zná i kontrola pravopisu.</p>
+        </div>
+      </div>
+      <div class="note" style="margin-top:18px">
+        Žádný slovník není dokonalý. Pokud ti nějaké slovo chybí nebo tam je navíc, rozporuj ho po hře – každá další verze slovník upraví. Zdrojový kód hry i postup sestavení slovníku jsou na <a href="https://github.com/RdanhelDev/jet-word-rush-android-game">GitHubu</a> pod licencí GNU GPL 2.
+      </div>
+    </section>
+
+    <section id="screenshoty">
+      <h2>Screenshoty</h2>
+      <div class="shots">
+        <figure><img src="../assets/img/jetwordrush/menu.jpg" width="540" height="960" loading="lazy" alt="Hlavní menu s nápisem WordRush z písmenových kostek"><figcaption>Hlavní menu</figcaption></figure>
+        <figure><img src="../assets/img/jetwordrush/banka.jpg" width="540" height="960" loading="lazy" alt="Banka 15 písmen, soupeř a prázdné slovo"><figcaption>Společná banka</figcaption></figure>
+        <figure><img src="../assets/img/jetwordrush/slovo.jpg" width="540" height="960" loading="lazy" alt="Poskládané slovo BALET za 16 bodů"><figcaption>Skládání slova</figcaption></figure>
+        <figure><img src="../assets/img/jetwordrush/vymena.jpg" width="540" height="960" loading="lazy" alt="Po odeslání slova nabídka výměny jednoho písmene v bance"><figcaption>Výměna písmene</figcaption></figure>
+        <figure><img src="../assets/img/jetwordrush/konec.jpg" width="540" height="960" loading="lazy" alt="Konec hry s výsledkem a tlačítkem Odveta"><figcaption>Konec hry</figcaption></figure>
+        <figure><img src="../assets/img/jetwordrush/pravidla.jpg" width="540" height="960" loading="lazy" alt="Pravidla hry v aplikaci"><figcaption>Pravidla</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="stahnout">
+      <h2>Ke stažení</h2>
+      <p class="section-lead">Jet WordRush je zdarma, bez reklam a bez nákupů v aplikaci. Hra se připravuje k vydání na Google Play.</p>
+
+      <div class="card">
+        <span class="tag">Připravuje se</span>
+        <h3>Android – Google Play</h3>
+        <p>Odkaz na Google Play přibude po vydání aplikace. Zásady ochrany osobních údajů jsou k dispozici už teď.</p>
+        <div class="actions" style="margin-top:18px">
+          <a class="btn ghost" href="../zasady-ochrany-osobnich-udaju/jet-wordrush/">Zásady ochrany osobních údajů</a>
+          <a class="btn ghost" href="https://github.com/RdanhelDev/jet-word-rush-android-game">Zdrojový kód (GitHub)</a>
+        </div>
+      </div>
+
+      <div class="note" style="margin-top:18px">
+        Jet WordRush je hobby projekt vytvořený ve volném čase s pomocí AI agenta.
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Rdanhel Dev · <a href="../zasady-ochrany-osobnich-udaju/jet-wordrush/">Zásady ochrany osobních údajů</a></span>
+    <a href="../">← Všechny projekty</a>
+  </div>
+</footer>
+
+</body>
+</html>
